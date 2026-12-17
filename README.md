@@ -4,7 +4,7 @@
 - Name: Umme Hani S
 - USN: 4BD25CS196
 - Department: Computer Science and Engineering
-- Subject: Data Structures and Algorithms
+- Subject: Data Structures and Applications
 
 ## Assignment Programs
 
