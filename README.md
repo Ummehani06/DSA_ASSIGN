@@ -1,4 +1,4 @@
-# Data Structures and Algorithms Assignment
+# Data Structures and Applications Assignment
 
 ## Student Details
 - Name: Umme Hani S
