@@ -1,6 +1,17 @@
 # DSA Assignment 1
 This folder contains my Data Structures and Applications Assignment 1 PDF
 
+## Student Details
+- Name: Umme Hani S
+- USN: 4BD25CS196
+- Department: Computer Science and Engineering
+- Subject: Data Structures and Applications
+
+## Assignment Programs
+
+This repository contains the C programs
+completed as part of the DSA assignment.
+
 ## Programs
 
 1. **Remove Duplicate Elements:** Removes duplicate elements from an array while keeping the first occurrences.
@@ -32,3 +43,6 @@ This folder contains my Data Structures and Applications Assignment 1 PDF
 ## Language Used
 
 - C Programming
+
+##Submitted To
+Dr. Abdul Razak
