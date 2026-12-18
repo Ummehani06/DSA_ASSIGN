@@ -44,5 +44,5 @@ completed as part of the DSA assignment.
 
 - C Programming
 
-##Submitted To
-Dr. Abdul Razak
+## Submitted To
+Dr. M S Abdul Razak
