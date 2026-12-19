@@ -11,36 +11,63 @@
 This repository contains 28 C programs from two assignments.
 
 ## Programs
-1.Assignment 1 – Arrays and Matrices
-2.Remove duplicates from an array
-3.Find second largest and second smallest elements
-4.Insert and delete an element
-5.Count element frequency
-6.Rotate an array left and right
-7.Print unique elements
-8.Two Sum
-9.Sum of secondary diagonal
-10.Maximum subarray sum
-11.Reverse an array
-12.Majority element
-13.Maximum sum of K consecutive elements
-14.Bubble sort
+Data Structures and Applications – Assignment 1
 
-Assignment 2 – Data Structures
-15.Valid brackets
-16.Longest valid parentheses
-17.Merge two sorted linked lists
-18.Swap adjacent linked-list nodes
-19.Rotate a linked list
-20.Remove duplicates from a sorted linked list
-21.Inorder tree traversal
-22.Count unique BSTs
-23.Generate unique BSTs
-24.Check tree symmetry
-25.Check identical trees
-26.Recover a BST
-27.Level-order tree traversal
-28.Sliding window maximum
+## Assignment Programs
+
+This folder contains the C programs completed as part of the DSA Assignment 1.
+
+## Programs
+
+1. Remove Duplicate Elements: Removes duplicate elements from an array while keeping the first occurrences.
+
+2. Second Largest and Second Smallest: Finds the second largest and second smallest distinct elements in an array.
+
+3. Insertion and Deletion: Inserts an element at a given position and deletes an element from a given position.
+
+4. Count Frequency of Each Element: Counts how many times each element appears in an array.
+
+5. Left and Right Rotation: Rotates an array to the left and right by a given number of positions.
+
+6. Print Unique Elements: Displays the elements that appear exactly once in an array.
+
+7. Two Sum: Finds the indices of two elements whose sum equals the given target.
+
+8. Sum of Right Diagonal of a Matrix: Calculates the sum of the elements in the secondary diagonal of a matrix.
+
+9. Maximum Subarray Sum: Finds the largest sum of a contiguous subarray.
+
+10. Reverse an Array: Reverses the elements of an array using the two-pointer method.
+
+11. Majority Element: Finds the element that appears more than N/2 times in an array.
+
+12. Maximum Sum of K Consecutive Elements: Finds the maximum sum of a continuous group of K elements.
+
+13. Sort an Array: Sorts the array elements in ascending order using Bubble Sort.
+
+## Language Used
+
+ C Programming
+
+## Programs
+Data Structures and Applications – Assignment 2
+
+## Assignment 2 – Data Structures
+List of Programs
+1. Checking Brackets: Checks whether all brackets are opened and closed correctly.
+2. Longest Valid Bracket String: Finds the longest part of a string with correctly matched brackets.
+3. Joining Two Sorted Lists: Combines two sorted linked lists into one sorted list.
+4. Swapping List Nodes: Swaps every two neighbouring nodes in a linked list.
+5. Rotating a List: Moves the nodes of a linked list to the right by a given number of positions.
+6. Removing Repeated Values: Removes duplicate values from a sorted linked list.
+7. Visiting Tree Nodes: Visits the nodes of a binary tree in left, root, and right order.
+8. Counting Different BSTs: Counts how many different BSTs can be made using numbers from 1 to n.
+9. Creating Different BSTs: Creates all possible unique BSTs using numbers from 1 to n.
+10. Checking Tree Symmetry: Checks whether a binary tree looks the same on both sides.
+11. Comparing Two Trees: Checks whether two binary trees have the same structure and values.
+12. Fixing a BST: Finds and fixes two nodes that have been swapped by mistake.
+13. Level-by-Level Tree Display: Displays the nodes of a binary tree level by level.
+14. Finding the Largest Number in Each Window: Finds the largest number as a window moves through an array.
 ## Language Used
 - C Programming
 
